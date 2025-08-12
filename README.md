@@ -29,7 +29,7 @@ npx playwright test --grep @login
 ```
 
 ## Config / Credentials
-Set the following in `.env`:
+
 ```
 BASE_URL=https://www.eventbookings.com
 BASE_EMAIL=yourbaseemail@gmail.com
